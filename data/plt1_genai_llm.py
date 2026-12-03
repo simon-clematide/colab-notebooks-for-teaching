@@ -33,13 +33,14 @@ def read_cache():
 
 CACHE = read_cache()  # read once, when llm.py is imported
 
-def call_api(instructions, text, model=None):
+def call_api(instructions, text, model=None, temperature=None):
     """Send one request to the SwissAI API and return the text of the reply.
 
     After a rate-limit, server, or connection error, wait and try again: 10, 20, 40, ... seconds.
     """
     model = model or MODEL
     client = openai.OpenAI(base_url=BASE_URL, api_key=os.environ["SWISSAI_RESEARCH_API_KEY"])
+    kwargs = {} if temperature is None else {"temperature": temperature}
     wait = 10
     for attempt in range(MAX_TRIES):
         try:
@@ -50,6 +51,7 @@ def call_api(instructions, text, model=None):
                     {"role": "user", "content": text},
                 ],
                 extra_body={"chat_template_kwargs": {"thinking": False}},
+                **kwargs,
             )
             time.sleep(MIN_DELAY_SECONDS)
             return response.choices[0].message.content
@@ -59,12 +61,14 @@ def call_api(instructions, text, model=None):
             wait = wait * 2
     sys.exit("The API failed too often; rerun later (the cache keeps what is done)")
 
-def ask(instructions, text, model=None):
-    """Return the reply; call the API only for a new question."""
+def ask(instructions, text, model=None, use_cache=True, temperature=None):
+    """Return the reply; call the API only for a new question (unless use_cache=False)."""
     model = model or MODEL
+    if not use_cache:
+        return call_api(instructions, text, model=model, temperature=temperature)
     key = (model, instructions, text)
     if key not in CACHE:
-        CACHE[key] = call_api(instructions, text, model=model)
+        CACHE[key] = call_api(instructions, text, model=model, temperature=temperature)
         record = {"model": model, "instructions": instructions,
                   "text": text, "reply": CACHE[key]}
         line = json.dumps(record, ensure_ascii=False)
