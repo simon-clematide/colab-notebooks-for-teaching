@@ -8,13 +8,13 @@
 {"n": "55-169", "sentence": "Œdward Whymper , en route for the Matterhorn .", "tool": "en", "label": "english"}
 {"n": "0-35", "sentence": "13. Mount Blackburn 4920 m. Alaska , Wrangell Mountains .", "tool": "en", "label": "other"}
 {"n": "59-278", "sentence": "Geological Observations in the Patagonian Cordillera , Eclogae geol. Helv. 1940 .", "tool": "en", "label": "english"}
-{"n": "10-136", "sentence": "« Da bringe mer allwä scho no läbig use ! »", "tool": "ch-de", "label": "german"}
-{"n": "16-29", "sentence": "Schi händ schi rächt g'wäiggt , sie haben sich recht umgetan .", "tool": "ch-de", "label": "german"}
-{"n": "16-56", "sentence": "Das isch so wie e guets Tau g'si , soviel wie ein rechter Tau .", "tool": "ch-de", "label": "german"}
+{"n": "10-136", "sentence": "« Da bringe mer allwä scho no läbig use ! »", "tool": "ch-de", "label": "swiss-german"}
+{"n": "16-29", "sentence": "Schi händ schi rächt g'wäiggt , sie haben sich recht umgetan .", "tool": "ch-de", "label": "swiss-german"}
+{"n": "16-56", "sentence": "Das isch so wie e guets Tau g'si , soviel wie ein rechter Tau .", "tool": "ch-de", "label": "swiss-german"}
 {"n": "59-111", "sentence": "Selbst in diesem entlegenen Tal ist nämlich der ganze Wald mit seinen gewaltigen Notofagus-Buchen abgebrannt worden .", "tool": "de", "label": "german"}
 {"n": "36-19", "sentence": "Welcher Cameratyp eignet sich speziell für die Gebirgsphotographie ?", "tool": "de", "label": "german"}
 {"n": "55-147", "sentence": "ils avaient mis un peu plus de trois heures pour gravir 400 mètres depuis le Col du Lion .", "tool": "fr", "label": "french"}
 {"n": "12-251", "sentence": "Nanga Parbat ( 8125 ) ( désastre au camp IV , 6185 ) ..", "tool": "fr", "label": "french"}
 {"n": "87-38", "sentence": "Ils empêchent de voir l' horizon dès les premières heures du matin jusqu' au couchant .", "tool": "fr", "label": "french"}
-{"n": "23-75", "sentence": "« Uresiphoites Helveticus sive itinera alpina » ( 1702-1723 ) ;", "tool": "en", "label": "other"}
+{"n": "23-75", "sentence": "« Uresiphoites Helveticus sive itinera alpina » ( 1702-1723 ) ;", "tool": "en", "label": "latin"}
 {"n": "17-191", "sentence": "Üna sajetta da orbantar , sieuida d' un sfrach formidabel , chi sdruvagliet lungs rimbombs illas valjadas dintuorn , füt il segnai da l' orizzi .", "tool": "rm", "label": "romansh"}
